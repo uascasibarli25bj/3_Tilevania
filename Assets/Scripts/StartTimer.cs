@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class StartTimer : MonoBehaviour
 {
-    void Start()
+        void Start()
     {
         GameSession.Instance.StartCrono();
     }

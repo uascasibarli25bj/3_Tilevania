@@ -113,11 +113,7 @@ public class GameSession : MonoBehaviour
         UI.gameObject.SetActive(false);
         GameSession.Instance.StopCrono();
         
-        EszenaIraunkorra eszena = FindFirstObjectByType<EszenaIraunkorra>();
-        if (eszena != null)
-        {
-            eszena.ResetEszenaIraunkorra();
-        }
+        FindFirstObjectByType<EszenaIraunkorra>().ResetEszenaIraunkorra();
 
         SceneManager.LoadScene("EndScore");
     }

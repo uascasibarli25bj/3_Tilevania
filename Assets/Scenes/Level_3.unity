@@ -15706,20 +15706,9 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 4101505695479159619, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2090643645}
-    - targetCorrespondingSourceObject: {fileID: 4101505695479159619, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1956443692}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
---- !u!4 &1619257576 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4101505695479159619, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
-  m_PrefabInstance: {fileID: 1619257575}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1666246860
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16903,8 +16892,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1956443691}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.70039, y: -8.87011, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -16918,7 +16907,7 @@ Transform:
   - {fileID: 1089795008}
   - {fileID: 1422094854}
   - {fileID: 730042248}
-  m_Father: {fileID: 1619257576}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &2020927912 stripped
 Transform:
@@ -17011,8 +17000,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2090643644}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.70039, y: -8.87011, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -17071,7 +17060,7 @@ Transform:
   - {fileID: 83202885}
   - {fileID: 1409790495}
   - {fileID: 2020927912}
-  m_Father: {fileID: 1619257576}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2136690109
 PrefabInstance:
@@ -25489,6 +25478,8 @@ SceneRoots:
   - {fileID: 112374412}
   - {fileID: 450161067494452513}
   - {fileID: 1619257575}
+  - {fileID: 2090643645}
+  - {fileID: 1956443692}
   - {fileID: 1120212872}
   - {fileID: 1043634596}
   - {fileID: 619394802}
