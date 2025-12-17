@@ -4,6 +4,7 @@ using UnityEngine;
 public class EtsaiaMugitzen : MonoBehaviour
 {
     [SerializeField] float speed = 1;
+    [SerializeField] int enemiePoint = 1;
 
     Rigidbody2D rb;
 
@@ -32,6 +33,11 @@ public class EtsaiaMugitzen : MonoBehaviour
         {
             speed *= -1;
             AldatuEtsaiaNoranzkoa();  
+        }
+
+        if (other.gameObject.layer == LayerMask.NameToLayer("Izartxoak"))
+        {
+            FindAnyObjectByType<GameSession>().AddEnemie(enemiePoint);
         }
     }
 

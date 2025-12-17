@@ -1576,7 +1576,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.7477822, y: -11.303009, z: -10}
+  m_LocalPosition: {x: 2.8151565, y: -11.306109, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12346,12 +12346,10 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 12.585066, y: 5.5624204}
-      - {x: -11.606058, y: 5.6365533}
-      - {x: -11.5761795, y: -8.472532}
-      - {x: -11.531266, y: -18.496674}
-      - {x: 17.919138, y: -18.508732}
-      - {x: 17.97452, y: 5.6274595}
+    - - {x: 42.5, y: 5.5}
+      - {x: -11.5, y: 5.5}
+      - {x: -11.5, y: -18.5}
+      - {x: 42.5, y: -18.5}
   m_UseDelaunayMesh: 0
 --- !u!1001 &812988122
 PrefabInstance:

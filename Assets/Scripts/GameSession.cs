@@ -1,33 +1,66 @@
+using Microsoft.Unity.VisualStudio.Editor;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class GameSession : MonoBehaviour
 {
+    [SerializeField] Canvas UI;
     [SerializeField] TextMeshProUGUI bizitzakTestua;
     [SerializeField] TextMeshProUGUI puntuazioaTestua;
 
     [SerializeField] int jokalariBizitzak = 3;
+    [SerializeField] UnityEngine.UI.Image[] hearts;
 
+    bool gameIsOver = false;
     int puntuazioa = 0;
+    int enemies = 0;
+
+    float runTime = 0f;
+    bool timerIsRunning = false;
+
+    public static GameSession Instance;
 
     void Awake()
-    { // SingletonPattern
-        int numGameSessions = FindObjectsByType<GameSession>(FindObjectsSortMode.None).Length;
-        if (numGameSessions > 1)
+    {
+        if (Instance != null)
         {
             Destroy(gameObject);
-        }
-        else
-        {
-            DontDestroyOnLoad(gameObject);
-        }
+            return;
+        }      
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
     }
 
     void Start()
     {
         bizitzakTestua.text = jokalariBizitzak.ToString();
         puntuazioaTestua.text = "0";
+    }
+
+    public void Update()
+    {
+        if (timerIsRunning)
+        {
+            runTime += Time.deltaTime;
+        }
+    }
+
+    public void StartCrono()
+    {
+        runTime = 0f;
+        timerIsRunning = true;
+    }
+
+    public void StopCrono()
+    {
+        timerIsRunning = false;
+    }
+
+    public float GetRunTime()
+    {
+        return runTime;
     }
 
     public void ProcessPlayerDeath()
@@ -38,6 +71,9 @@ public class GameSession : MonoBehaviour
         }
         else
         {
+            gameIsOver = true;
+
+            TakeLife();
             ResetGameSession();
         }
     }
@@ -48,18 +84,78 @@ public class GameSession : MonoBehaviour
         int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentSceneIndex);
         bizitzakTestua.text = jokalariBizitzak.ToString();
+        Lifes(jokalariBizitzak);
+    }
+
+    public void Lifes(int actualLives)
+    {
+        for (int i = 0; i < hearts.Length; i++)
+        {
+            if (i < actualLives)
+                hearts[i].enabled = true;
+            else
+                hearts[i].enabled = false;
+        }
+    }
+
+    public int GetLives()
+    {
+        return jokalariBizitzak;
+    }
+
+    public int GetScore()
+    {
+        return puntuazioa;
     }
 
     void ResetGameSession()
     {
-        FindFirstObjectByType<EszenaIraunkorra>().ResetEszenaIraunkorra();
+        UI.gameObject.SetActive(false);
+        GameSession.Instance.StopCrono();
+        
+        EszenaIraunkorra eszena = FindFirstObjectByType<EszenaIraunkorra>();
+        if (eszena != null)
+        {
+            eszena.ResetEszenaIraunkorra();
+        }
+
         SceneManager.LoadScene("EndScore");
-        Destroy(gameObject);
     }
 
     public void AddToScore(int addToScore)
     {
         puntuazioa += addToScore;
         puntuazioaTestua.text = puntuazioa.ToString();
+    }
+
+    public void AddEnemie(int addToScore)
+    {
+        enemies += addToScore;
+    }
+
+    public int GetEnemies()
+    {
+        return enemies;
+    }
+
+    public bool IsGameOver()
+    {
+        return gameIsOver;
+    }
+
+    public void ResetAll()
+    {
+        jokalariBizitzak = 3;
+        puntuazioa = 0;
+        enemies = 0;
+
+        runTime = 0f;
+        timerIsRunning = false;
+        gameIsOver = false;
+    }
+
+    public void DestroySession()
+    {
+        Destroy(gameObject);
     }
 }
