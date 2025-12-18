@@ -37,6 +37,7 @@ public class MainMenuInteractions : MonoBehaviour
     void IrtenJokotik()
     {
         Application.Quit();
+        UnityEditor.EditorApplication.isPlaying = false;
     }
 
     void OnTriggerEnter2D(Collider2D other)

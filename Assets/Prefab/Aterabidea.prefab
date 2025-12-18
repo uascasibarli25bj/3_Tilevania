@@ -150,4 +150,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7655b80123e85a946b241a7dbc974c46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeveletikAtera
-  itxaronDenbora: 1
+  itxaronDenbora: 0.5

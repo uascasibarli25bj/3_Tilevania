@@ -61,7 +61,7 @@ public class PertsonaiMugimendua : MonoBehaviour
 
         if (value.isPressed) // baldin eta saltatzeko tekla sakatu...
         {
-            myRB.linearVelocity = new Vector2(myRB.linearVelocity.x, jumpForce); // ...salto egin
+            myRB.linearVelocity = new Vector2(myRB.linearVelocity.x * jumpForce, jumpForce); // ...salto egin
         }
     }
     

@@ -8,6 +8,7 @@ public class GameSession : MonoBehaviour
     [SerializeField] Canvas UI;
     [SerializeField] TextMeshProUGUI bizitzakTestua;
     [SerializeField] TextMeshProUGUI puntuazioaTestua;
+    [SerializeField] TextMeshProUGUI denboraTestua;
 
     [SerializeField] int jokalariBizitzak = 3;
     [SerializeField] UnityEngine.UI.Image[] hearts;
@@ -27,7 +28,7 @@ public class GameSession : MonoBehaviour
         {
             Destroy(gameObject);
             return;
-        }      
+        }
 
         Instance = this;
         DontDestroyOnLoad(gameObject);
@@ -44,6 +45,14 @@ public class GameSession : MonoBehaviour
         if (timerIsRunning)
         {
             runTime += Time.deltaTime;
+            denboraTestua.text = runTime.ToString("F2");
+        }
+
+        int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+
+        if (currentSceneIndex == 4)
+        {
+            ResetGameSession();
         }
     }
 
@@ -72,8 +81,7 @@ public class GameSession : MonoBehaviour
         else
         {
             gameIsOver = true;
-
-            TakeLife();
+            jokalariBizitzak--;
             ResetGameSession();
         }
     }

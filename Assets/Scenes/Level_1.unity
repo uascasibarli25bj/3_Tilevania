@@ -507,6 +507,7 @@ GameObject:
   - component: {fileID: 458989307}
   - component: {fileID: 458989306}
   - component: {fileID: 458989305}
+  - component: {fileID: 458989309}
   m_Layer: 0
   m_Name: Run Camera
   m_TagString: Untagged
@@ -623,6 +624,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1358346123}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &458989309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 458989304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68bb026fafb42b14791938953eaace77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBasicMultiChannelPerlin
+  NoiseProfile: {fileID: 0}
+  PivotOffset: {x: 0, y: 0, z: 0}
+  AmplitudeGain: 0
+  FrequencyGain: 1
+  m_NoiseOffsets: {x: 0, y: 0, z: 0}
 --- !u!95 &506254205 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 6799190299794733464, guid: 1bd6db00bca37eb41b602eadfb1042f4, type: 3}
@@ -760,7 +778,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.728394, y: -1.336, z: -10}
+  m_LocalPosition: {x: 2.72156, y: -1.33601, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4704,7 +4722,7 @@ Transform:
   m_GameObject: {fileID: 963613861}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.4269903, y: -2.26838, z: 0}
+  m_LocalPosition: {x: -5.0711, y: 0.25655007, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4712,7 +4730,7 @@ Transform:
   - {fileID: 1314412193}
   - {fileID: 823873440}
   - {fileID: 836752592}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 5815607276159690715}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1043634595
 GameObject:
@@ -9483,9 +9501,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 4101505695479159619, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 963613862}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
+--- !u!4 &5815607276159690715 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4101505695479159619, guid: 6280b5e476f31f149871695e827afe5d, type: 3}
+  m_PrefabInstance: {fileID: 5815607276159690714}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -9494,7 +9520,6 @@ SceneRoots:
   - {fileID: 450161067494452513}
   - {fileID: 1596834000}
   - {fileID: 5815607276159690714}
-  - {fileID: 963613862}
   - {fileID: 1165185693824150518}
   - {fileID: 1043634596}
   - {fileID: 619394802}
