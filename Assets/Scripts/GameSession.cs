@@ -118,6 +118,7 @@ public class GameSession : MonoBehaviour
 
     void ResetGameSession()
     {
+        BackgroundMusic.StopMusic();
         UI.gameObject.SetActive(false);
         GameSession.Instance.StopCrono();
         

@@ -3,20 +3,23 @@ using UnityEngine;
 public class TxanponaHartu : MonoBehaviour
 {
     [SerializeField] int txanponBalioa = 100;
-    bool dagoenekoHartuta = false;
-    AudioSource audioSource;
+    [SerializeField] AudioClip coinClip;
 
-    void Start()
-    {
-        audioSource = GetComponent<AudioSource>();
-    }
+    bool dagoenekoHartuta = false;
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.gameObject.layer == LayerMask.NameToLayer("Player") && !dagoenekoHartuta)
         {
             dagoenekoHartuta = true;
-            AudioSource.PlayClipAtPoint(audioSource.clip, transform.position);
+
+            // Reproducir sonido desde el jugador (seguro)
+            AudioSource playerAudio = other.GetComponent<AudioSource>();
+            if (playerAudio != null && coinClip != null)
+            {
+                playerAudio.PlayOneShot(coinClip);
+            }
+
             FindAnyObjectByType<GameSession>().AddToScore(txanponBalioa);
             Destroy(gameObject);
         }
