@@ -81,7 +81,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1931850137
-  m_SortingLayer: 4
+  m_SortingLayer: 5
   m_SortingOrder: -1
   m_Sprite: {fileID: -2080440546571199364, guid: d54856f05a8fd5b4f8a38ce26a5dc7f8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -143,7 +143,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: e06597e2b51dca8479167236b6f8f989, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.75
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -261,3 +261,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 89410be4ba8bdca4cb3438dd05843153, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TxanponaHartu
+  txanponBalioa: 100
+  coinClip: {fileID: 8300000, guid: e06597e2b51dca8479167236b6f8f989, type: 3}
